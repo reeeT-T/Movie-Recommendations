@@ -1,8 +1,4 @@
-"""Stage 1: Dataset Inspection and Initial Exploratory Data Analysis (EDA).
 
-Run from the project root:
-    python src/explore_data.py
-"""
 
 from pathlib import Path
 import pandas as pd

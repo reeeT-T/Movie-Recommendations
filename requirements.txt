@@ -1,7 +1,10 @@
 pandas
 numpy
+scipy
 scikit-learn
-streamlit
+joblib
+fastapi
+uvicorn
 jupyter
 ipykernel
 matplotlib

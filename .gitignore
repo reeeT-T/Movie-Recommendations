@@ -12,6 +12,10 @@ __pycache__/
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+
 # Datasets and saved models (do not commit large files)
 data/raw/*
 data/processed/*
